@@ -51,6 +51,7 @@ const posts = [
 // ASOSIY SAHIFA
 // ──────────────────────────────────────
 export default function BlogPost({ params }) {
+  return notFound();
   const { slug } = React.use(params);
   const post = posts.find((p) => p.slug === slug);
   if (!post) return notFound();

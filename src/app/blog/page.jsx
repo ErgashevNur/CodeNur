@@ -1,6 +1,5 @@
 // app/blog/page.jsx
 "use client";
-import Link from "next/link";
 
 const posts = [
   {
@@ -62,33 +61,28 @@ export default function Blog() {
       {/* Posts */}
       <div className="space-y-3">
         {posts.map((post) => (
-          <Link key={post.id} href={`/blog/${post.slug}`}>
-            <div className="group flex items-start justify-between gap-4 rounded-xl border border-zinc-100 p-5 hover:border-zinc-300 hover:bg-zinc-50 transition-all duration-200">
-              <div className="flex-1 min-w-0">
-                <div className="flex items-center gap-2 mb-2">
-                  <span
-                    className={`text-xs font-semibold px-2 py-0.5 rounded ${
-                      tagColors[post.tag] || "bg-zinc-100 text-zinc-600"
-                    }`}
-                  >
-                    {post.tag}
-                  </span>
-                  <span className="text-xs text-zinc-400 font-mono">
-                    {post.date}
-                  </span>
-                </div>
-                <h2 className="font-semibold text-base text-zinc-900 mb-1 group-hover:text-black">
-                  {post.title}
-                </h2>
-                <p className="text-sm text-zinc-500 leading-relaxed line-clamp-2">
-                  {post.content}
-                </p>
+          <div key={post.id} className="flex items-start justify-between gap-4 rounded-xl border border-zinc-100 p-5">
+            <div className="flex-1 min-w-0">
+              <div className="flex items-center gap-2 mb-2">
+                <span
+                  className={`text-xs font-semibold px-2 py-0.5 rounded ${
+                    tagColors[post.tag] || "bg-zinc-100 text-zinc-600"
+                  }`}
+                >
+                  {post.tag}
+                </span>
+                <span className="text-xs text-zinc-400 font-mono">
+                  {post.date}
+                </span>
               </div>
-              <span className="text-zinc-300 group-hover:text-zinc-600 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all text-lg shrink-0 mt-1">
-                ↗
-              </span>
+              <h2 className="font-semibold text-base text-zinc-900 mb-1">
+                {post.title}
+              </h2>
+              <p className="text-sm text-zinc-500 leading-relaxed line-clamp-2">
+                {post.content}
+              </p>
             </div>
-          </Link>
+          </div>
         ))}
       </div>
     </div>
