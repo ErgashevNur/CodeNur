@@ -126,7 +126,7 @@ export default function Social() {
               })} scale-[80%]`}
               onClick={() => {
                 window?.open(
-                  "/Muhammadnurulloh_Ergashev_rezyume.pdf",
+                  "/MuhammadNurulloh_Resume.pdf",
                   "_blank"
                 );
               }}
