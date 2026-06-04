@@ -4,18 +4,25 @@ import Link from "next/link";
 
 const posts = [
   {
+    id: 3,
+    title: "Kotibam.uz: Ovoz va AI bilan CRM",
+    date: "2026-05-01",
+    slug: "kotibam-loyihasi",
+    content: "Oddiy CRM emas — ovoz orqali lead qo'shish va ROP AI tizimi. Sotuv operatorining real natijalariga qarab leadlarni avtomatik taqsimlash.",
+  },
+  {
     id: 1,
     title: "Badiiyat loyihasi: Onlayn kutubxona yaratish",
     date: "2025-04-03",
     slug: "badiiyat-loyihasi",
-    content: `“Badiiyat” loyihasi — bu badiiy adabiyotga ixtisoslashgan zamonaviy onlayn kutubxona bo‘lib, foydalanuvchilarga asarlar o‘qish, mualliflar haqida ma'lumot olish va o‘z kutubxonasini shakllantirish imkonini beradi.`,
+    content: "Badiiyat loyihasi — bu badiiy adabiyotga ixtisoslashgan zamonaviy onlayn kutubxona bo'lib, foydalanuvchilarga asarlar o'qish, mualliflar haqida ma'lumot olish va o'z kutubxonasini shakllantirish imkonini beradi.",
   },
   {
     id: 2,
     title: "Chizlab: Chizmachilikga oid maqolalar sayti.",
     date: "2025-03-20",
     slug: "chizlab",
-    content: `“Chizlab loyhasi O'zbekistondagi yagona chizmachilikga oid maqolalarni ozida jamlagan sayt...`,
+    content: "Chizlab loyihasi O'zbekistondagi yagona chizmachilikga oid maqolalarni o'zida jamlagan sayt...",
   },
 ];
 
@@ -41,7 +48,7 @@ export default function Blog() {
                   : post.content}
               </p>
               <span className="inline-block mt-4 text-sm text-blue-500 hover:underline">
-                Batafsil o'qish →
+                Batafsil o&apos;qish &rarr;
               </span>
             </div>
           </Link>

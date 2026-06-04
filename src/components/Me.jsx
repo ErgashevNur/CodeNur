@@ -12,7 +12,7 @@ import { Skills } from "./Skills";
 export default function Me() {
   return (
     <section className="py-5 flex sm:items-center h-full">
-      <div className="container max-w-screen-lg mx-auto px-5 md:flex justify-between">
+      <div className="container max-w-screen-lg mx-auto px-5 md:flex justify-between items-center">
         <div>
           <div className="flex flex-col items-center mb-5 gap-3 sm:gap-6 sm:flex-row">
             <Image
@@ -28,10 +28,10 @@ export default function Me() {
               <h2 className="text-2xl font-medium mb-1 sm:text-4xl">
                 MuhammadNurulloh
               </h2>
-              <span className="text-slate-500 text-lg font-medium mb-2 sm:text-2xl">
-                {/* <WordRotate words={["FrontEnd dasturchi", "ReactJs, NextJS"]} /> */}
-                FrontEnd dasturchi
-              </span>
+              <div className="flex gap-2 mb-2">
+                <span className="badge-blue">Frontend Developer</span>
+                <span className="badge-gray">AI Engineer</span>
+              </div>
 
               <Social />
             </div>
@@ -60,7 +60,7 @@ export default function Me() {
                 })} animate-slide-top delay-900 text-lg`}
                 href="/projects/"
               >
-                <HyperText>Yechimlar</HyperText>
+                Yechimlar
               </Link>
               <Link
                 className={`${buttonVariants({
@@ -74,7 +74,7 @@ export default function Me() {
           </div>
         </div>
 
-        <div className="md:mt-48">
+        <div className="md:w-[420px] md:h-[420px] shrink-0">
           <Skills />
         </div>
       </div>

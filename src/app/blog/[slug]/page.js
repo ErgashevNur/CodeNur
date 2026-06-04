@@ -14,6 +14,14 @@ import { LinkedInLogoIcon } from "@radix-ui/react-icons";
 // ──────────────────────────────────────
 const posts = [
   {
+    slug: "kotibam-loyihasi",
+    title: "Kotibam.uz: Ovoz va AI bilan CRM",
+    date: "2026-yil 01-may",
+    image: "/image copy .png",
+    tags: ["#Flutter", "#NextJS", "#NodeJS", "#OpenAI", "#PostgreSQL", "#AI"],
+    content: `Muammo: CRM'larda qo'lda lead qo'shish\n\nHar bir sotuv operatori kuniga o'nlab leadlarni qo'lda tizimga kiritishi kerak edi. Bu vaqt sarfi va xato kiritish xavfi demak.\n\nYechim: Ovoz orqali qo'shish\n\nKotibam.uz da biz ovozni matnga aylantirish texnologiyasini joriy qildik. Operator telefon orqali gaplashib, lead ma'lumotlarini aytadi — tizim avtomatik saqlaydi. OpenAI Whisper va GPT yordamida ma'lumotlar strukturalanadi.\n\nROP AI nima va qanday ishlaydi\n\nROP AI (Real-time Operator Performance AI) — bu sotuv operatorlarining real natijalarini tahlil qilib, yangi kelayotgan leadlarni eng samarali operatorga avtomatik yo'naltiruvchi tizim.\n\nNatija\n\nSotuv jarayoni 40% tezlashdi. Operator vaqtining 60% qo'lda kiritishdan ozod bo'ldi. App Store va Play Market da mavjud.`,
+  },
+  {
     slug: "badiiyat-loyihasi",
     title: "Badiiyat – O‘zbekistonning ilk raqamli kutubxonasi",
     date: "2025-yil 06-may",

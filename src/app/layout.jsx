@@ -6,7 +6,7 @@ import ClientWrapper from "@/components/ClientWrapper";
 export const metadata = {
   title: "MuhammadNurullohning portfolio sahifasi",
   description:
-    "MuhammadNurulloh haqida barcha ma'lumotlarni bu yerdan topishingiz mumkin. Barcha yangiliklar codenur.uz sahifasida",
+    "MuhammadNurulloh haqida barcha ma'lumotlarni bu yerdan topishingiz mumkin. codenur.vercel.app",
 };
 
 export default function RootLayout({ children }) {
